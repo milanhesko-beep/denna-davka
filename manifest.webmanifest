@@ -1,0 +1,30 @@
+{
+ "name": "Denná dávka angličtiny",
+ "short_name": "Denná dávka",
+ "description": "Angličtina každý deň: nové slová vo vetách, opakovanie s rozostupom, gramatika a nepravidelné slovesá.",
+ "lang": "sk",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F2F4F8",
+ "theme_color": "#16213A",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
